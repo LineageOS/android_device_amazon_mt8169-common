@@ -125,6 +125,7 @@ PRODUCT_PACKAGES += \
     Launcher3OverlayCommon \
     LineageSettingsOverlayCommon \
     LineageSettingsProviderOverlayCommon \
+    MssiWifiCountryOverlay \
     NcmTetheringOverlay \
     SystemUIOverlayCommon
 
